@@ -1,3 +1,9 @@
+peercoin (0.15.3-1) stable; urgency=high
+
+  * New upstream release with updated checkpoints and security fixes.
+
+ -- Peerchemist <peerchemist@protonmail.ch>  Thu, 03 Dec 2026 14:38:45 +0100
+
 peercoin (0.15.2-3) stable; urgency=medium
 
   * Build Buster armhf packages from the legacy Raspbian archive.
